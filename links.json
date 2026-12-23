@@ -31,6 +31,7 @@
       "icon": "msg_link",
       "url": {
         "ExteraMax": "https://github.com/MaxExteraPlugins/ExteraMax",
+        "GroupAutoTag": "https://github.com/MaxExteraPlugins/GroupAutoTag",
         "MaxTrace": "https://github.com/MaxExteraPlugins/max_trace",
         "add_to_folder": "https://github.com/MaxExteraPlugins/add_to_folder",
         "archiver": "https://github.com/MaxExteraPlugins/archiver",
@@ -45,6 +46,7 @@
         "fast_answers": "https://github.com/MaxExteraPlugins/fast_answers",
         "folder_control": "https://github.com/MaxExteraPlugins/folder_control",
         "hide_pinned_messages": "https://github.com/MaxExteraPlugins/hide_pinned_messages",
+        "max_cactus_export": "https://github.com/MaxExteraPlugins/max_cactus_export",
         "max_music_stats": "https://github.com/MaxExteraPlugins/max_music_stats",
         "max_trace": "https://github.com/MaxExteraPlugins/max_trace",
         "media_folders": "https://github.com/MaxExteraPlugins/media_folders",

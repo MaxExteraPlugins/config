@@ -17,14 +17,6 @@
     },
     {
       "title": {
-        "ru": "Поддержать автора",
-        "en": "Support author"
-      },
-      "icon": "msg_share",
-      "url": ""
-    },
-    {
-      "title": {
         "ru": "Сообщить о баге",
         "en": "Report a bug"
       },
